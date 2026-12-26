@@ -38,16 +38,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def _find_samples() -> Path:
-    """Locate the sample-cases JSON whether it sits at the repo root or in Docs/."""
+    """Locate the sample-cases JSON whether it sits at the repo root or in docs/."""
     for candidate in (
         ROOT / "SUST_Preli_Sample_Cases.json",
-        ROOT / "Docs" / "SUST_Preli_Sample_Cases.json",
         ROOT / "docs" / "SUST_Preli_Sample_Cases.json",
     ):
         if candidate.exists():
             return candidate
     raise FileNotFoundError(
-        "SUST_Preli_Sample_Cases.json not found at repo root or in Docs/."
+        "SUST_Preli_Sample_Cases.json not found at repo root or in docs/."
     )
 
 

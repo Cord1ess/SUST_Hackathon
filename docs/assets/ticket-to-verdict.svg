@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" width="960" height="424" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">From ticket to verdict</title>
+  <desc id="d">Sample case 02. The customer says a 2000 taka transfer went to the wrong person. The history shows three transfers to the same recipient, so the service marks the evidence as inconsistent and asks for human review.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#0f766e"/></marker>
+  </defs>
+  <rect x=".5" y=".5" width="959" height="423" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+
+  <!-- Ticket -->
+  <rect x="24" y="24" width="424" height="376" rx="8" fill="#fff" stroke="#d0d7de"/>
+  <text x="44" y="56" font-size="13" font-weight="600" fill="#57606a">Ticket TKT-002</text>
+  <text x="44" y="90" font-size="18" font-weight="600" fill="#1f2328">“I sent 2000 to the wrong person</text>
+  <text x="44" y="115" font-size="18" font-weight="600" fill="#1f2328">by mistake. Please reverse it.”</text>
+  <line x1="44" y1="140" x2="428" y2="140" stroke="#d8dee4"/>
+  <text x="44" y="168" font-size="13" font-weight="600" fill="#57606a">Recent transfers</text>
+
+  <rect x="36" y="184" width="400" height="56" rx="6" fill="#e6f4f1" stroke="#0f766e"/>
+  <g font-size="15" fill="#1f2328">
+    <text x="48" y="207" font-weight="600">TXN-9202</text><text x="424" y="207" text-anchor="end" font-weight="600">2000 BDT</text>
+    <text x="48" y="267">TXN-9180</text><text x="424" y="267" text-anchor="end">2500 BDT</text>
+    <text x="48" y="327">TXN-9145</text><text x="424" y="327" text-anchor="end">1500 BDT</text>
+  </g>
+  <g font-size="13" fill="#57606a">
+    <text x="48" y="228">to +8801812345678</text><text x="424" y="228" text-anchor="end">14 April</text>
+    <text x="48" y="288">to +8801812345678</text><text x="424" y="288" text-anchor="end">10 April</text>
+    <text x="48" y="348">to +8801812345678</text><text x="424" y="348" text-anchor="end">5 April</text>
+  </g>
+  <text x="48" y="382" font-size="13" fill="#9a3412">Same recipient all three times</text>
+
+  <line x1="458" y1="212" x2="500" y2="212" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- Verdict -->
+  <rect x="512" y="24" width="424" height="376" rx="8" fill="#fff" stroke="#d0d7de"/>
+  <text x="532" y="56" font-size="13" font-weight="600" fill="#57606a">Verdict for the support agent</text>
+  <g font-size="14" fill="#57606a">
+    <text x="532" y="92">Transaction</text><text x="532" y="122">Evidence</text><text x="532" y="152">Case type</text>
+    <text x="532" y="182">Severity</text><text x="532" y="212">Department</text><text x="532" y="242">Human review</text>
+  </g>
+  <rect x="660" y="105" width="106" height="24" rx="12" fill="#fff1e6"/>
+  <g font-size="15" font-weight="600" fill="#1f2328">
+    <text x="670" y="92">TXN-9202</text><text x="670" y="122" fill="#9a3412">inconsistent</text><text x="670" y="152">wrong_transfer</text>
+    <text x="670" y="182">medium</text><text x="670" y="212">dispute_resolution</text><text x="670" y="242">required</text>
+  </g>
+  <line x1="532" y1="264" x2="916" y2="264" stroke="#d8dee4"/>
+  <text x="532" y="291" font-size="13" font-weight="600" fill="#57606a">Customer reply</text>
+  <g font-size="14" fill="#1f2328">
+    <text x="532" y="315">We have noted your concern about transaction</text>
+    <text x="532" y="335">TXN-9202. Our dispute team will review the case</text>
+    <text x="532" y="355">carefully and contact you through official support</text>
+    <text x="532" y="375">channels. Please never share your PIN, OTP, or …</text>
+  </g>
+</svg>

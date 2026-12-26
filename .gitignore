@@ -21,4 +21,4 @@ env/
 *.log
 
 # Organizer-provided reference materials (not redistributed)
-Docs/*.pdf
+docs/*.pdf
