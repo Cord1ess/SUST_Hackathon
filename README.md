@@ -22,16 +22,11 @@ Rules produce a complete answer first. A language model can then refine the reas
 
 ```mermaid
 flowchart TD
-    A["POST /analyze-ticket"] --> B{"Valid request?"}
-    B -- No --> X["400 or 422 error"]
-    B -- Yes --> C["<b>Rule engine</b><br/>Match transaction, judge evidence,<br/>classify and route"]
-    C --> D{"LLM key set?"}
-    D -- Yes --> L["<b>LLM review</b> (optional)<br/>Refine the verdict"]
-    L -- Usable answer --> M["Check values and<br/>transaction ID"]
-    L -- Error or timeout --> S
-    D -- No --> S
-    M --> S["<b>Safety layer</b><br/>Reply and next action<br/>from fixed templates"]
-    S --> R["Schema check, then 200 JSON"]
+    A["Complaint and transactions"] --> C["<b>Rule engine</b><br/>Complete verdict"]
+    C -- LLM on --> L["<b>LLM review</b><br/>Refined verdict"]
+    C -- LLM off --> S["<b>Safety layer</b><br/>Templated reply"]
+    L -- "Checked answer, or<br/>rules if it fails" --> S
+    S --> R["JSON response"]
 ```
 
 - **Rules:** keyword, amount, and transaction-type matching covers English, Bangla, and common romanized Bangla. If several transactions fit equally well, the service asks for more detail instead of guessing.
